@@ -1,0 +1,4 @@
+,score_validated,total_violations,critical_violations
+score_validated,1.0,0.9689957370867641,0.9583504976816878
+total_violations,0.9689957370867641,1.0,0.8762693441240571
+critical_violations,0.9583504976816878,0.8762693441240571,1.0

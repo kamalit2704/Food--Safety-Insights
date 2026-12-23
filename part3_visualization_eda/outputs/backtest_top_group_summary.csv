@@ -1,0 +1,6 @@
+ranking_method,establishments_selected,mean_future_score,median_future_score
+rank_historical_average,489,15.202453987730062,12.0
+rank_historical_maximum,489,14.826993865030675,12.0
+rank_historical_latest,489,12.65783912747103,11.0
+rank_historical_combined,489,14.321779141104296,12.0
+rank_historical_random,489,9.496182685753238,8.0
