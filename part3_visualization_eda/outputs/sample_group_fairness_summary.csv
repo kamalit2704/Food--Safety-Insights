@@ -1,0 +1,4 @@
+sample_group,establishments,mean_average_score,median_average_score,mean_inspections
+Larger sample (6+),1480,16.731963286338285,15.857142857142858,6.894594594594595
+Low sample (1-2),1245,7.843775100401606,6.5,1.904417670682731
+Medium sample (3-5),4869,10.321616348326144,9.5,3.831587594988704

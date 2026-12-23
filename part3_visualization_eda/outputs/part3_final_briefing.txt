@@ -1,0 +1,18 @@
+PART 3: FOOD SAFETY VISUALIZATION AND EDA
+
+1. The dataset contains 7,600 establishments, 31,984 inspections, and 102,350 violation records.
+
+2. The average validated inspection score is 12.60. Lower scores indicate safer inspections.
+
+3. IQR analysis identified 1,302 statistical outliers. These records were flagged, not deleted.
+
+4. Summer average score was 14.19, while non-summer average score was 12.00. The difference was 2.18 points.
+
+5. The previous-versus-current inspection comparison showed an average score decrease of 2.31 points.
+
+6. Among inspections followed within 60 days, 84.66% showed an improved score. This does not establish causation.
+
+7. Historical average ranking achieved 42.13% precision and 1.80 lift in the time-based backtest.
+
+8. Historical rankings can help prioritise inspections, but their recall was limited. Sample size and cuisine/borough differences should be considered.
+

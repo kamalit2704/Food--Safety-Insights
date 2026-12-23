@@ -1,0 +1,6 @@
+ranking_method,spearman_correlation_with_future_score
+rank_historical_average,-0.2659696723577395
+rank_historical_maximum,-0.24830318023531264
+rank_historical_latest,-0.14406643548339496
+rank_historical_combined,-0.24035722043947325
+rank_historical_random,0.012187275359826139
