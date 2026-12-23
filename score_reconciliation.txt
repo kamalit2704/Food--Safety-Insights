@@ -1,0 +1,11 @@
+FINAL SCORE RECONCILIATION
+-------------------------
+Total violation codes: 26
+Inspections with calculated points: 27086
+Unknown violation records: 250
+Matching scores: 30263
+Score disagreements: 487
+Missing recorded scores: 1079
+
+REMAINING UNKNOWN CODES
+99Z: 250

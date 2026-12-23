@@ -1,0 +1,37 @@
+FOODSAFETY INSIGHTS - PART 1 SUMMARY
+====================================
+
+FINAL DATA COUNTS
+Establishments: 7600
+Inspections: 31829
+Violations: 101829
+Violation codes: 26
+
+VIOLATION CODE VALIDATION
+Unknown violation records: 1326
+Invalid point records: 0
+
+SCORE RECONCILIATION
+Matching scores: 29276
+Score disagreements: 1474
+Missing recorded scores: 1079
+
+CALCULATED GRADES
+A: 19660
+B: 7679
+C: 3411
+Unknown: 1079
+
+RECORDED GRADES
+A: 18977
+B: 1700
+C: 511
+N: 1562
+P: 793
+Unknown: 1667
+Z: 6619
+
+Recorded grades are preserved separately from calculated grades.
+Calculated grades use score thresholds: A (0-13), B (14-27), C (28+).
+Violation point totals are calculated from the violation code lookup.
+Score disagreements are reported and recorded scores are not overwritten.
