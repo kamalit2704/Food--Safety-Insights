@@ -1,0 +1,254 @@
+violation_id,inspection_id,violation_code_x,critical_flag,critical_flag_normalized,code_normalized,lookup_critical,est_id,inspection_date_validated,score_validated,violation_code_y,description,category,is_critical,points,code_merge_status
+140,4024451,99Z,Critical,Critical,99Z,,95400053,2025-01-26,8.0,,,,,,left_only
+222,4003158,99Z,Not Critical,Not Critical,99Z,,63748480,2022-05-08,2.0,,,,,,left_only
+617,4020703,99Z,Not Critical,Not Critical,99Z,,28771875,2024-08-05,9.0,,,,,,left_only
+642,4011989,99Z,Not Critical,Not Critical,99Z,,25400262,2023-07-06,14.0,,,,,,left_only
+1430,4009741,99Z,Critical,Critical,99Z,,37344003,2023-01-30,26.0,,,,,,left_only
+1598,4012722,99Z,Not Critical,Not Critical,99Z,,37986763,2023-08-09,3.0,,,,,,left_only
+1959,4030614,99Z,,,99Z,,90560337,2025-10-29,16.0,,,,,,left_only
+2019,4007986,99Z,Not Critical,Not Critical,99Z,,77943668,2022-10-22,31.0,,,,,,left_only
+2110,4009425,99Z,Not Critical,Not Critical,99Z,,30100015,2022-12-27,38.0,,,,,,left_only
+2845,4008821,99Z,Critical,Critical,99Z,,97812525,2022-11-19,31.0,,,,,,left_only
+3238,4006366,99Z,Critical,Critical,99Z,,25650598,2022-08-29,7.0,,,,,,left_only
+3551,4017181,99Z,Critical,Critical,99Z,,18415231,2024-02-16,40.0,,,,,,left_only
+3915,4017297,99Z,Not Critical,Not Critical,99Z,,70977586,2024-02-20,4.0,,,,,,left_only
+4676,4026657,99Z,Critical,Critical,99Z,,64922605,2025-05-06,49.0,,,,,,left_only
+5972,4017700,99Z,Not Critical,Not Critical,99Z,,30287661,2024-03-09,60.0,,,,,,left_only
+6372,4017223,99Z,Not Critical,Not Critical,99Z,,72997387,2024-02-17,36.0,,,,,,left_only
+6812,4016072,99Z,Critical,Critical,99Z,,74865348,2023-12-25,18.0,,,,,,left_only
+9662,4000494,99Z,Critical,Critical,99Z,,56879819,2022-01-29,18.0,,,,,,left_only
+9901,4006422,99Z,Not Critical,Not Critical,99Z,,41344951,2022-08-31,29.0,,,,,,left_only
+10303,4001706,99Z,Critical,Critical,99Z,,43567000,2022-03-18,17.0,,,,,,left_only
+11243,4011140,99Z,Not Critical,Not Critical,99Z,,88460287,2023-05-20,8.0,,,,,,left_only
+11464,4007199,99Z,N,Not Critical,99Z,,98533127,2022-09-25,30.0,,,,,,left_only
+11536,4029741,99Z,Not Critical,Not Critical,99Z,,86128209,2025-09-20,27.0,,,,,,left_only
+12104,4013185,99Z,Critical,Critical,99Z,,32713300,2023-08-29,20.0,,,,,,left_only
+12240,4005908,99Z,Not Critical,Not Critical,99Z,,48558411,2022-08-12,5.0,,,,,,left_only
+12632,4006438,99Z,Not Critical,Not Critical,99Z,,70521123,2022-08-31,69.0,,,,,,left_only
+13631,4016273,99Z,Not Critical,Not Critical,99Z,,39095207,2024-01-04,29.0,,,,,,left_only
+13690,4000664,99Z,Critical,Critical,99Z,,42427253,2022-02-06,34.0,,,,,,left_only
+13846,4026353,99Z,Not Critical,Not Critical,99Z,,97722777,2025-04-22,12.0,,,,,,left_only
+13848,4012431,99Z,Critical,Critical,99Z,,22262581,2023-07-27,17.0,,,,,,left_only
+14490,4014775,99Z,Critical,Critical,99Z,,42637960,2023-10-29,20.0,,,,,,left_only
+14635,4005959,99Z,Not Critical,Not Critical,99Z,,76404054,2022-08-14,66.0,,,,,,left_only
+14708,4012681,99Z,Not Critical,Not Critical,99Z,,56001131,2023-08-07,15.0,,,,,,left_only
+15318,4007952,99Z,Not Critical,Not Critical,99Z,,63585815,2022-10-21,27.0,,,,,,left_only
+15996,4018845,99Z,Not Critical,Not Critical,99Z,,54295500,2024-05-06,40.0,,,,,,left_only
+16281,4005564,99Z,Critical,Critical,99Z,,31637180,2022-08-01,16.0,,,,,,left_only
+16677,4025980,99Z,Critical,Critical,99Z,,56067996,2025-04-05,31.0,,,,,,left_only
+17845,4023859,99Z,Not Critical,Not Critical,99Z,,88185369,2024-12-28,14.0,,,,,,left_only
+18324,4010776,99Z,Critical,Critical,99Z,,91758089,2023-04-27,11.0,,,,,,left_only
+18332,4018247,99Z,Not Critical,Not Critical,99Z,,84621929,2024-04-05,28.0,,,,,,left_only
+19257,4024027,99Z,Critical,Critical,99Z,,42955687,2025-01-05,16.0,,,,,,left_only
+19374,4019162,99Z,Not Critical,Not Critical,99Z,,20544751,2024-05-23,6.0,,,,,,left_only
+19537,4027967,99Z,Not Critical,Not Critical,99Z,,95406317,2025-07-05,18.0,,,,,,left_only
+20128,4022699,99Z,Critical,Critical,99Z,,89626354,2024-11-01,21.0,,,,,,left_only
+20373,4028506,99Z,Critical,Critical,99Z,,87254373,2025-07-29,12.0,,,,,,left_only
+20549,4002118,99Z,Not Critical,Not Critical,99Z,,61042674,2022-04-02,23.0,,,,,,left_only
+20561,4012864,99Z,Critical,Critical,99Z,,36055912,2023-08-15,39.0,,,,,,left_only
+21093,4019418,99Z,Not Critical,Not Critical,99Z,,97625034,2024-06-04,46.0,,,,,,left_only
+21557,4027132,99Z,Not Critical,Not Critical,99Z,,13385940,2025-05-29,38.0,,,,,,left_only
+21777,4016604,99Z,Not Critical,Not Critical,99Z,,35184682,2024-01-20,25.0,,,,,,left_only
+22182,4800189,99Z,Critical,Critical,99Z,,27528427,2022-04-01,20.0,,,,,,left_only
+23016,4013312,99Z,Not Critical,Not Critical,99Z,,96888822,2023-09-02,29.0,,,,,,left_only
+23909,4011332,99Z,Not Critical,Not Critical,99Z,,45337115,2023-06-01,2.0,,,,,,left_only
+25670,4028604,99Z,Critical,Critical,99Z,,84781696,2025-08-03,14.0,,,,,,left_only
+25825,4004937,99Z,Critical,Critical,99Z,,34745824,2022-07-12,39.0,,,,,,left_only
+25985,4030437,99Z,Critical,Critical,99Z,,10396022,2025-10-21,33.0,,,,,,left_only
+26052,4002621,99Z,Not Critical,Not Critical,99Z,,52106639,2022-04-20,8.0,,,,,,left_only
+26173,4012505,99Z,Not Critical,Not Critical,99Z,,77136623,2023-07-30,20.0,,,,,,left_only
+26596,4029836,99Z,Not Critical,Not Critical,99Z,,38276111,2025-09-24,15.0,,,,,,left_only
+27036,4014188,99Z,Critical,Critical,99Z,,66772270,2023-10-05,37.0,,,,,,left_only
+27394,4023177,99Z,Not Critical,Not Critical,99Z,,25704574,2024-11-25,36.0,,,,,,left_only
+27568,4002478,99Z,Not Critical,Not Critical,99Z,,35374346,2022-04-15,27.0,,,,,,left_only
+27852,4022533,99Z,Not Critical,Not Critical,99Z,,42427253,2024-10-25,30.0,,,,,,left_only
+27949,4023893,99Z,Critical,Critical,99Z,,66923525,2024-12-30,5.0,,,,,,left_only
+27998,4027548,99Z,Not Critical,Not Critical,99Z,,10082423,2025-06-17,11.0,,,,,,left_only
+28173,4029345,99Z,Not Critical,Not Critical,99Z,,13392323,2025-09-04,48.0,,,,,,left_only
+28280,4024528,99Z,Not Critical,Not Critical,99Z,,86935678,2025-01-30,4.0,,,,,,left_only
+28480,4001962,99Z,Critical,Critical,99Z,,54848870,2022-03-27,20.0,,,,,,left_only
+28520,4028441,99Z,Critical,Critical,99Z,,33251980,2025-07-27,27.0,,,,,,left_only
+28549,4004183,99Z,Critical,Critical,99Z,,42612556,2022-06-15,33.0,,,,,,left_only
+28569,4011003,99Z,Critical,Critical,99Z,,85269531,2023-05-11,25.0,,,,,,left_only
+30455,4008252,99Z,Critical,Critical,99Z,,12861084,2022-11-01,28.0,,,,,,left_only
+30464,4029589,99Z,Critical,Critical,99Z,,65151443,2025-09-14,25.0,,,,,,left_only
+31098,4022351,99Z,Not Critical,Not Critical,99Z,,33195867,2024-10-17,56.0,,,,,,left_only
+31250,4016508,99Z,Not Critical,Not Critical,99Z,,49069456,2024-01-15,23.0,,,,,,left_only
+31277,4028485,99Z,Not Critical,Not Critical,99Z,,12915361,2025-07-29,16.0,,,,,,left_only
+31411,4022259,99Z,Critical,Critical,99Z,,42960532,2024-10-13,7.0,,,,,,left_only
+31962,4031678,99Z,Critical,Critical,99Z,,16918821,2025-12-28,8.0,,,,,,left_only
+32078,4018790,99Z,Not Critical,Not Critical,99Z,,78733593,2024-05-03,20.0,,,,,,left_only
+32163,4004683,99Z,Critical,Critical,99Z,,24212191,2022-07-04,36.0,,,,,,left_only
+32991,4014861,99Z,Critical,Critical,99Z,,49394168,2023-11-01,66.0,,,,,,left_only
+33744,4003013,99Z,Not Critical,Not Critical,99Z,,67637078,2022-05-03,8.0,,,,,,left_only
+33765,4006138,99Z,Not Critical,Not Critical,99Z,,40380910,2022-08-21,30.0,,,,,,left_only
+33886,4008416,99Z,Not Critical,Not Critical,99Z,,68095513,2022-11-06,11.0,,,,,,left_only
+34000,4010491,99Z,Not Critical,Not Critical,99Z,,43882826,2023-04-06,8.0,,,,,,left_only
+34249,4005112,99Z,Critical,Critical,99Z,,51822808,2022-07-17,26.0,,,,,,left_only
+34743,4014618,99Z,Critical,Critical,99Z,,67659126,2023-10-22,22.0,,,,,,left_only
+35058,4010988,99Z,Not Critical,Not Critical,99Z,,12114216,2023-05-11,8.0,,,,,,left_only
+35290,4006802,99Z,Critical,Critical,99Z,,80212363,2022-09-12,,,,,,,left_only
+35839,4006343,99Z,Critical,Critical,99Z,,54712099,2022-08-28,23.0,,,,,,left_only
+36195,4020106,99Z,Not Critical,Not Critical,99Z,,83237878,2024-07-07,21.0,,,,,,left_only
+36217,4027886,99Z,Critical,Critical,99Z,,98417845,2025-07-02,18.0,,,,,,left_only
+36705,4019984,99Z,Not Critical,Not Critical,99Z,,80583357,2024-07-01,9.0,,,,,,left_only
+36867,4017024,99Z,Critical,Critical,99Z,,29029823,2024-02-08,14.0,,,,,,left_only
+37236,4010093,99Z,Critical,Critical,99Z,,85343991,2023-03-05,38.0,,,,,,left_only
+37486,4005481,99Z,Not Critical,Not Critical,99Z,,49327734,2022-07-29,38.0,,,,,,left_only
+37552,4001904,99Z,Not Critical,Not Critical,99Z,,39295046,2022-03-25,20.0,,,,,,left_only
+37810,4030595,99Z,Critical,Critical,99Z,,10120158,2025-10-29,31.0,,,,,,left_only
+37879,4016817,99Z,Critical,Critical,99Z,,25124163,2024-01-29,34.0,,,,,,left_only
+38366,4009357,99Z,Not Critical,Not Critical,99Z,,50766960,2022-12-20,13.0,,,,,,left_only
+38778,4015771,99Z,Critical,Critical,99Z,,75267405,2023-12-12,21.0,,,,,,left_only
+39506,4015285,99Z,Critical,Critical,99Z,,77493609,2023-11-20,18.0,,,,,,left_only
+39578,4010211,99Z,Not Critical,Not Critical,99Z,,94323699,2023-03-14,18.0,,,,,,left_only
+39906,4007097,99Z,Critical,Critical,99Z,,80700773,2022-09-22,24.0,,,,,,left_only
+40078,4800074,99Z,Critical,Critical,99Z,,10569452,2025-04-17,14.0,,,,,,left_only
+40787,4014589,99Z,Critical,Critical,99Z,,50616944,2023-10-21,20.0,,,,,,left_only
+41769,4006410,99Z,Critical,Critical,99Z,,91758089,2022-08-30,21.0,,,,,,left_only
+42929,4017726,99Z,Critical,Critical,99Z,,69503642,2024-03-10,17.0,,,,,,left_only
+42954,4012814,99Z,Not Critical,Not Critical,99Z,,93592097,2023-08-12,20.0,,,,,,left_only
+43439,4000369,99Z,Not Critical,Not Critical,99Z,,75550288,2022-01-23,53.0,,,,,,left_only
+43773,4022834,99Z,Critical,Critical,99Z,,27194215,2024-11-09,15.0,,,,,,left_only
+44564,4007803,99Z,Critical,Critical,99Z,,74069391,2022-10-16,13.0,,,,,,left_only
+45613,4025475,99Z,Not Critical,Not Critical,99Z,,92673232,2025-03-12,7.0,,,,,,left_only
+45743,4016626,99Z,Critical,Critical,99Z,,13231107,2024-01-21,65.0,,,,,,left_only
+46163,4000240,99Z,Critical,Critical,99Z,,37621496,2022-01-16,22.0,,,,,,left_only
+46848,4007735,99Z,Not Critical,Not Critical,99Z,,71824903,2022-10-14,2.0,,,,,,left_only
+46896,4022968,99Z,Critical,Critical,99Z,,21697116,2024-11-15,17.0,,,,,,left_only
+47529,4004453,99Z,Not Critical,Not Critical,99Z,,58071949,2022-06-25,21.0,,,,,,left_only
+47778,4022449,99Z,critical,Critical,99Z,,55095788,2024-10-21,11.0,,,,,,left_only
+47809,4017016,99Z,Not Critical,Not Critical,99Z,,94060632,2024-02-07,29.0,,,,,,left_only
+48688,4023530,99Z,Critical,Critical,99Z,,38664223,2024-12-11,5.0,,,,,,left_only
+48745,4005825,99Z,Not Critical,Not Critical,99Z,,62380790,2022-08-09,41.0,,,,,,left_only
+49146,4025397,99Z,Critical,Critical,99Z,,21939887,2025-03-10,21.0,,,,,,left_only
+49304,4030838,99Z,Not Critical,Not Critical,99Z,,38444568,2025-11-10,14.0,,,,,,left_only
+50066,4003846,99Z,Critical,Critical,99Z,,76903730,2022-06-02,25.0,,,,,,left_only
+50658,4013436,99Z,Critical,Critical,99Z,,39134237,2023-09-07,51.0,,,,,,left_only
+51195,4021339,99Z,critical,Critical,99Z,,63699784,2024-09-03,50.0,,,,,,left_only
+51561,4001436,99Z,Not Critical,Not Critical,99Z,,54954332,2022-03-09,33.0,,,,,,left_only
+51804,4017641,99Z,Not Critical,Not Critical,99Z,,87911389,2024-03-06,23.0,,,,,,left_only
+51885,4005318,99Z,Not Critical,Not Critical,99Z,,84996543,2022-07-24,32.0,,,,,,left_only
+52001,4016576,99Z,Not Critical,Not Critical,99Z,,11803165,2024-01-19,7.0,,,,,,left_only
+52089,4020709,99Z,Critical,Critical,99Z,,42555011,2024-08-05,44.0,,,,,,left_only
+53119,4030049,99Z,Critical,Critical,99Z,,49716611,2025-10-02,11.0,,,,,,left_only
+53403,4019438,99Z,Not Critical,Not Critical,99Z,,88595864,2024-06-05,14.0,,,,,,left_only
+53648,4020300,99Z,Critical,Critical,99Z,,43107285,2024-07-18,15.0,,,,,,left_only
+53760,4001371,99Z,Critical,Critical,99Z,,98784718,2022-03-06,,,,,,,left_only
+54073,4008922,99Z,Not Critical,Not Critical,99Z,,92920910,2022-11-22,70.0,,,,,,left_only
+54392,4012538,99Z,Critical,Critical,99Z,,28795829,2023-08-01,6.0,,,,,,left_only
+54598,4008352,99Z,Not Critical,Not Critical,99Z,,78396634,2022-11-04,3.0,,,,,,left_only
+55890,4026931,99Z,Not Critical,Not Critical,99Z,,17248241,2025-05-19,17.0,,,,,,left_only
+56409,4014818,99Z,Not Critical,Not Critical,99Z,,13359365,2023-10-31,9.0,,,,,,left_only
+56465,4019397,99Z,Not Critical,Not Critical,99Z,,58209819,2024-06-03,35.0,,,,,,left_only
+56660,4005626,99Z,Critical,Critical,99Z,,22307176,2022-08-03,19.0,,,,,,left_only
+57014,4004874,99Z,Critical,Critical,99Z,,13000182,2022-07-10,24.0,,,,,,left_only
+57139,4023698,99Z,Not Critical,Not Critical,99Z,,17544918,2024-12-20,14.0,,,,,,left_only
+57188,4800182,99Z,Not Critical,Not Critical,99Z,,70552657,2024-07-04,28.0,,,,,,left_only
+57236,4002884,99Z,Critical,Critical,99Z,,31475970,2022-04-29,14.0,,,,,,left_only
+57329,4010277,99Z,Not Critical,Not Critical,99Z,,81358761,2023-03-19,20.0,,,,,,left_only
+57735,4019558,99Z,Critical,Critical,99Z,,15699873,2024-06-12,9.0,,,,,,left_only
+57829,4021708,99Z,Critical,Critical,99Z,,29141715,2024-09-18,17.0,,,,,,left_only
+58438,4006565,99Z,Not Critical,Not Critical,99Z,,53751305,2022-09-05,4.0,,,,,,left_only
+58639,4024353,99Z,Critical,Critical,99Z,,69412164,2025-01-21,7.0,,,,,,left_only
+58844,4029805,99Z,Not Critical,Not Critical,99Z,,34372091,2025-09-23,2.0,,,,,,left_only
+59803,4012568,99Z,Not Critical,Not Critical,99Z,,59814644,2023-08-02,43.0,,,,,,left_only
+60650,4014811,99Z,Critical,Critical,99Z,,86248810,2023-10-30,42.0,,,,,,left_only
+61418,4024537,99Z,Critical,Critical,99Z,,28042184,2025-01-31,35.0,,,,,,left_only
+61519,4003765,99Z,Not Critical,Not Critical,99Z,,60352460,2022-05-30,17.0,,,,,,left_only
+61580,4003803,99Z,Not Critical,Not Critical,99Z,,49203765,2022-06-01,41.0,,,,,,left_only
+62427,4014725,99Z,Not Critical,Not Critical,99Z,,84993005,2023-10-27,6.0,,,,,,left_only
+63126,4029576,99Z,Critical,Critical,99Z,,88697251,2025-09-13,12.0,,,,,,left_only
+63270,4011129,99Z,Not Critical,Not Critical,99Z,,82302505,2023-05-19,2.0,,,,,,left_only
+63875,4010454,99Z,Not Critical,Not Critical,99Z,,13639477,2023-04-03,12.0,,,,,,left_only
+64321,4027155,99Z,Critical,Critical,99Z,,42868220,2025-05-30,14.0,,,,,,left_only
+64750,4027728,99Z,Not Critical,Not Critical,99Z,,24888591,2025-06-25,6.0,,,,,,left_only
+64803,4023854,99Z,Not Critical,Not Critical,99Z,,62403329,2024-12-28,,,,,,,left_only
+65338,4012521,99Z,Critical,Critical,99Z,,51961670,2023-07-31,32.0,,,,,,left_only
+65743,4031698,99Z,Not Critical,Not Critical,99Z,,27964869,2025-12-29,23.0,,,,,,left_only
+66354,4007595,99Z,Not Critical,Not Critical,99Z,,40845119,2022-10-09,19.0,,,,,,left_only
+67125,4025999,99Z,Not Critical,Not Critical,99Z,,23344091,2025-04-06,4.0,,,,,,left_only
+68181,4018709,99Z,Not Critical,Not Critical,99Z,,40780308,2024-04-29,8.0,,,,,,left_only
+68289,4017918,99Z,Critical,Critical,99Z,,56197853,2024-03-19,16.0,,,,,,left_only
+68410,4011327,99Z,Critical,Critical,99Z,,18322042,2023-06-01,36.0,,,,,,left_only
+68739,4020719,99Z,Critical,Critical,99Z,,67662774,2024-08-05,38.0,,,,,,left_only
+68986,4008170,99Z,Not Critical,Not Critical,99Z,,14597261,2022-10-29,26.0,,,,,,left_only
+69327,4008044,99Z,Not Critical,Not Critical,99Z,,63854049,2022-10-24,16.0,,,,,,left_only
+69520,4019130,99Z,Not Critical,Not Critical,99Z,,97113275,2024-05-20,45.0,,,,,,left_only
+70244,4010510,99Z,,,99Z,,61656244,2023-04-08,47.0,,,,,,left_only
+71945,4027187,99Z,Not Critical,Not Critical,99Z,,82331788,2025-05-31,10.0,,,,,,left_only
+72283,4015099,99Z,Not Critical,Not Critical,99Z,,14349718,2023-11-12,20.0,,,,,,left_only
+72531,4015687,99Z,Not Critical,Not Critical,99Z,,10356272,2023-12-09,2.0,,,,,,left_only
+73132,4020972,99Z,Critical,Critical,99Z,,63962894,2024-08-17,32.0,,,,,,left_only
+73643,4002996,99Z,Not Critical,Not Critical,99Z,,94915778,2022-05-02,,,,,,,left_only
+73690,4005830,99Z,Not Critical,Not Critical,99Z,,76382503,2022-08-09,,,,,,,left_only
+73957,4027164,99Z,Not Critical,Not Critical,99Z,,71639501,2025-05-30,12.0,,,,,,left_only
+74541,4014318,99Z,Not Critical,Not Critical,99Z,,25422531,2023-10-11,13.0,,,,,,left_only
+75724,4004035,99Z,Not Critical,Not Critical,99Z,,80799565,2022-06-09,11.0,,,,,,left_only
+75766,4020092,99Z,Critical,Critical,99Z,,98147909,2024-07-06,11.0,,,,,,left_only
+75855,4023812,99Z,Critical,Critical,99Z,,86615261,2024-12-25,38.0,,,,,,left_only
+75927,4014123,99Z,,,99Z,,31881417,2023-10-03,20.0,,,,,,left_only
+76226,4005867,99Z,Not Critical,Not Critical,99Z,,95231331,2022-08-10,57.0,,,,,,left_only
+76813,4006390,99Z,Critical,Critical,99Z,,14578821,2022-08-30,33.0,,,,,,left_only
+76976,4004417,99Z,Not Critical,Not Critical,99Z,,33476584,2022-06-24,27.0,,,,,,left_only
+77104,4023562,99Z,Not Critical,Not Critical,99Z,,77916026,2024-12-13,2.0,,,,,,left_only
+77699,4013532,99Z,Critical,Critical,99Z,,81790862,2023-09-10,8.0,,,,,,left_only
+77916,4026523,99Z,Not Critical,Not Critical,99Z,,21180525,2025-05-01,70.0,,,,,,left_only
+77993,4031214,99Z,Not Critical,Not Critical,99Z,,29569834,2025-12-02,30.0,,,,,,left_only
+80171,4007669,99Z,Y,Critical,99Z,,73984667,2022-10-11,12.0,,,,,,left_only
+80923,4000749,99Z,Critical,Critical,99Z,,64417545,2022-02-09,30.0,,,,,,left_only
+80946,4007767,99Z,Not Critical,Not Critical,99Z,,63626225,2022-10-15,5.0,,,,,,left_only
+81220,4030990,99Z,Critical,Critical,99Z,,36176679,2025-11-19,63.0,,,,,,left_only
+81360,4027678,99Z,Critical,Critical,99Z,,18497906,2025-06-23,29.0,,,,,,left_only
+81516,4018009,99Z,Not Critical,Not Critical,99Z,,60697658,2024-03-24,13.0,,,,,,left_only
+82296,4017806,99Z,Not Critical,Not Critical,99Z,,53027319,2024-03-14,12.0,,,,,,left_only
+83457,4028852,99Z,Not Critical,Not Critical,99Z,,26451533,2025-08-14,14.0,,,,,,left_only
+83859,4009307,99Z,Critical,Critical,99Z,,65767300,2022-12-16,26.0,,,,,,left_only
+84509,4023218,99Z,Not Critical,Not Critical,99Z,,86575247,2024-11-26,,,,,,,left_only
+84754,4002828,99Z,Critical,Critical,99Z,,55065711,2022-04-27,41.0,,,,,,left_only
+85418,4028657,99Z,N,Not Critical,99Z,,16009591,2025-08-06,15.0,,,,,,left_only
+85713,4005798,99Z,Critical,Critical,99Z,,75667761,2022-08-08,13.0,,,,,,left_only
+85764,4029324,99Z,Not Critical,Not Critical,99Z,,81894812,2025-09-02,26.0,,,,,,left_only
+85940,4021449,99Z,Critical,Critical,99Z,,22070014,2024-09-08,15.0,,,,,,left_only
+87368,4024007,99Z,Not Critical,Not Critical,99Z,,46491816,2025-01-04,16.0,,,,,,left_only
+87426,4025836,99Z,Critical,Critical,99Z,,77978041,2025-03-29,73.0,,,,,,left_only
+87866,4000915,99Z,Not Critical,Not Critical,99Z,,24540767,2022-02-17,28.0,,,,,,left_only
+88533,4021416,99Z,Critical,Critical,99Z,,12674588,2024-09-07,7.0,,,,,,left_only
+88543,4017251,99Z,Critical,Critical,99Z,,78839784,2024-02-18,27.0,,,,,,left_only
+89580,4022801,99Z,Critical,Critical,99Z,,52971946,2024-11-07,19.0,,,,,,left_only
+90350,4014889,99Z,Not Critical,Not Critical,99Z,,74452781,2023-11-02,30.0,,,,,,left_only
+90411,4029326,99Z,Critical,Critical,99Z,,98424824,2025-09-02,25.0,,,,,,left_only
+90566,4011811,99Z,Critical,Critical,99Z,,83102063,2023-06-27,20.0,,,,,,left_only
+90833,4005984,99Z,Not Critical,Not Critical,99Z,,70473185,2022-08-15,20.0,,,,,,left_only
+90852,4000151,99Z,Not Critical,Not Critical,99Z,,34580741,2022-01-10,6.0,,,,,,left_only
+91093,4015370,99Z,Not Critical,Not Critical,99Z,,71296174,2023-11-24,4.0,,,,,,left_only
+91454,4010366,99Z,Not Critical,Not Critical,99Z,,60242062,2023-03-26,57.0,,,,,,left_only
+92106,4000192,99Z,Critical,Critical,99Z,,22829378,2022-01-13,42.0,,,,,,left_only
+92151,4012008,99Z,Critical,Critical,99Z,,16712673,2023-07-07,47.0,,,,,,left_only
+93162,4001065,99Z,Not Critical,Not Critical,99Z,,45663016,2022-02-23,10.0,,,,,,left_only
+93718,4006936,99Z,Not Critical,Not Critical,99Z,,46562210,2022-09-17,39.0,,,,,,left_only
+93730,4028980,99Z,Not Critical,Not Critical,99Z,,21771629,2025-08-19,40.0,,,,,,left_only
+93778,4026919,99Z,Not Critical,Not Critical,99Z,,68649658,2025-05-18,24.0,,,,,,left_only
+93929,4014945,99Z,Not Critical,Not Critical,99Z,,25825707,2023-11-05,16.0,,,,,,left_only
+94049,4021068,99Z,Not Critical,Not Critical,99Z,,43576442,2024-08-21,17.0,,,,,,left_only
+94136,4012378,99Z,Critical,Critical,99Z,,57491929,2023-07-24,11.0,,,,,,left_only
+94187,4030458,99Z,Critical,Critical,99Z,,37986763,2025-10-22,14.0,,,,,,left_only
+94477,4024532,99Z,Critical,Critical,99Z,,16326698,2025-01-31,6.0,,,,,,left_only
+94514,4000233,99Z,Not Critical,Not Critical,99Z,,88517690,2022-01-15,37.0,,,,,,left_only
+94657,4018459,99Z,Critical,Critical,99Z,,16282961,2024-04-16,35.0,,,,,,left_only
+95114,4002257,99Z,Not Critical,Not Critical,99Z,,55795338,2022-04-07,14.0,,,,,,left_only
+95469,4023620,99Z,Not Critical,Not Critical,99Z,,82231495,2024-12-16,33.0,,,,,,left_only
+97366,4008278,99Z,Not Critical,Not Critical,99Z,,11243563,2022-11-02,,,,,,,left_only
+97385,4016954,99Z,Critical,Critical,99Z,,95099802,2024-02-04,13.0,,,,,,left_only
+97515,4020394,99Z,Not Critical,Not Critical,99Z,,70556163,2024-07-22,,,,,,,left_only
+97636,4026998,99Z,Critical,Critical,99Z,,68431824,2025-05-22,6.0,,,,,,left_only
+97951,4800145,99Z,Not Critical,Not Critical,99Z,,53747955,2024-09-29,4.0,,,,,,left_only
+98243,4014422,99Z,Critical,Critical,99Z,,25833286,2023-10-15,,,,,,,left_only
+99552,4025425,99Z,Not Critical,Not Critical,99Z,,23973907,2025-03-11,7.0,,,,,,left_only
+99811,4013939,99Z,Critical,Critical,99Z,,42858222,2023-09-26,28.0,,,,,,left_only
+99877,4015909,99Z,Critical,Critical,99Z,,80628400,2023-12-18,47.0,,,,,,left_only
+101440,4001515,99Z,Not Critical,Not Critical,99Z,,15523156,2022-03-12,25.0,,,,,,left_only
+101649,4006604,99Z,Critical,Critical,99Z,,87940049,2022-09-06,30.0,,,,,,left_only
+101991,4023936,99Z,Critical,Critical,99Z,,14752573,2025-01-02,32.0,,,,,,left_only
+102230,4007996,99Z,Critical,Critical,99Z,,14426736,2022-10-23,,,,,,,left_only
+102361,4024787,99Z,Critical,Critical,99Z,,85417668,2025-02-09,8.0,,,,,,left_only

@@ -1,0 +1,30 @@
+FOODSAFETY INSIGHTS - PART 2 SUMMARY
+==================================================
+
+DATASET SIZES
+------------------------------
+Establishments: 7600
+Analysis inspections: 31984
+Analysis violations: 102350
+Violation codes: 26
+
+DATA QUALITY
+------------------------------
+Duplicate inspection IDs: 0
+Invalid establishment links: 0
+Invalid inspection links: 0
+Unknown violation code records: 253
+
+NUMPY SCORE ANALYSIS
+------------------------------
+Valid scores: 31231
+Grade A: 19967
+Grade B: 7809
+Grade C: 3455
+Mean score: 12.60
+Median score: 9.00
+90th percentile: 29.00
+
+REPEAT OFFENDER ANALYSIS
+------------------------------
+Establishments with at least two high-risk inspections: 754
